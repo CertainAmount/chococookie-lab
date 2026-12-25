@@ -13,9 +13,11 @@
 ## 노트 목록 (최신순)
 
 <!-- notes:start -->
+- PDF 용량 줄이기, 압축해도 그대로인 파일을 쪽당 용량으로 나눠 잰 기록 (발행 전) · [연구 노트](notes/pdf-compress-why-not-smaller/) · 기준일 2026-12-25
 - 한글 파일 PDF 변환, 한글 없이 칸을 채우면 쪽수는 같아도 맨 아랫줄이 잘릴 수 있다 (발행 전) · [연구 노트](notes/hwp-to-pdf-without-hangul/) · 기준일 2026-12-25
 - 서치콘솔 클릭수 감소, 고친 글은 안 고친 글보다 한 달에 네 번쯤 더 눌렸다 (발행 전) · [연구 노트](notes/google-ctr-drop-same-rank/) · 기준일 2026-12-25
 - 갤럭시 S27 나오기 전 중고폰 판매, S25 매입가는 S26 공개 직전보다 지금이 더 높다 (발행 전) · [연구 노트](notes/galaxy-s27-sell-old-phone-timing/) · 기준일 2026-12-25
+- PDF 용량 측정 엔진 (발행 전) · [연구 노트](notes/engine-pdf-shrink/) · 기준일 2026-12-25
 - 한글 파일 PDF 변환 대조 엔진 (발행 전) · [연구 노트](notes/engine-hwp-pdf-fidelity/) · 기준일 2026-12-25
 - 서치콘솔 클릭 비교 엔진 (발행 전) · [연구 노트](notes/engine-gsc-ctr/) · 기준일 2026-12-25
 - 정보처리기사 우대 공고, 개발 신입 36건 중 10건·필수는 0건 (발행 전) · [연구 노트](notes/info-processing-engineer-backend-job-postings/) · 기준일 2026-11-24
