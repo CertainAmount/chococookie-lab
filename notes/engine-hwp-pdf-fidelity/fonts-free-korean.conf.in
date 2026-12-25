@@ -1,0 +1,26 @@
+<?xml version="1.0"?><!DOCTYPE fontconfig SYSTEM "fonts.dtd">
+<!-- 문서가 쓰는 글꼴이 없을 때 무료 한글 글꼴로 대신하게 한다. @DIR@은 글꼴 폴더 -->
+<fontconfig><include>/etc/fonts/fonts.conf</include><dir>@DIR@</dir>
+<match target="pattern"><test name="family"><string>바탕</string></test><edit name="family" mode="assign" binding="same"><string>Baekmuk Batang</string></edit></match>
+<match target="pattern"><test name="family"><string>Batang</string></test><edit name="family" mode="assign" binding="same"><string>Baekmuk Batang</string></edit></match>
+<match target="pattern"><test name="family"><string>바탕체</string></test><edit name="family" mode="assign" binding="same"><string>Baekmuk Batang</string></edit></match>
+<match target="pattern"><test name="family"><string>BatangChe</string></test><edit name="family" mode="assign" binding="same"><string>Baekmuk Batang</string></edit></match>
+<match target="pattern"><test name="family"><string>함초롬바탕</string></test><edit name="family" mode="assign" binding="same"><string>Baekmuk Batang</string></edit></match>
+<match target="pattern"><test name="family"><string>HCR Batang</string></test><edit name="family" mode="assign" binding="same"><string>Baekmuk Batang</string></edit></match>
+<match target="pattern"><test name="family"><string>한컴바탕</string></test><edit name="family" mode="assign" binding="same"><string>Baekmuk Batang</string></edit></match>
+<match target="pattern"><test name="family"><string>휴먼명조</string></test><edit name="family" mode="assign" binding="same"><string>Baekmuk Batang</string></edit></match>
+<match target="pattern"><test name="family"><string>HYSinMyeongJo-Medium</string></test><edit name="family" mode="assign" binding="same"><string>Baekmuk Batang</string></edit></match>
+<match target="pattern"><test name="family"><string>신명 신명조</string></test><edit name="family" mode="assign" binding="same"><string>Baekmuk Batang</string></edit></match>
+<match target="pattern"><test name="family"><string>돋움</string></test><edit name="family" mode="assign" binding="same"><string>Baekmuk Dotum</string></edit></match>
+<match target="pattern"><test name="family"><string>Dotum</string></test><edit name="family" mode="assign" binding="same"><string>Baekmuk Dotum</string></edit></match>
+<match target="pattern"><test name="family"><string>돋움체</string></test><edit name="family" mode="assign" binding="same"><string>Baekmuk Dotum</string></edit></match>
+<match target="pattern"><test name="family"><string>함초롬돋움</string></test><edit name="family" mode="assign" binding="same"><string>Baekmuk Dotum</string></edit></match>
+<match target="pattern"><test name="family"><string>HCR Dotum</string></test><edit name="family" mode="assign" binding="same"><string>Baekmuk Dotum</string></edit></match>
+<match target="pattern"><test name="family"><string>굴림</string></test><edit name="family" mode="assign" binding="same"><string>Baekmuk Dotum</string></edit></match>
+<match target="pattern"><test name="family"><string>한양중고딕</string></test><edit name="family" mode="assign" binding="same"><string>Baekmuk Dotum</string></edit></match>
+<match target="pattern"><test name="family"><string>한컴돋움</string></test><edit name="family" mode="assign" binding="same"><string>Baekmuk Dotum</string></edit></match>
+<match target="pattern"><test name="family"><string>맑은 고딕</string></test><edit name="family" mode="assign" binding="same"><string>NanumGothic</string></edit></match>
+<match target="pattern"><test name="family"><string>Malgun Gothic</string></test><edit name="family" mode="assign" binding="same"><string>NanumGothic</string></edit></match>
+<match target="pattern"><test name="family"><string>HY헤드라인M</string></test><edit name="family" mode="assign" binding="same"><string>Baekmuk Headline</string></edit></match>
+<match target="pattern"><test name="family"><string>HYHeadLine-Medium</string></test><edit name="family" mode="assign" binding="same"><string>Baekmuk Headline</string></edit></match>
+</fontconfig>
